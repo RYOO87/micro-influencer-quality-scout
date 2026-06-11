@@ -4,7 +4,9 @@
 
 ![screenshot](docs/screenshot.png)
 
-**🕹️ 라이브 데모: (배포 후 링크 추가 예정)**
+**🕹️ 라이브 데모: https://micro-influencer-quality-scout-jueqe7ywdks3vl3recauhz.streamlit.app**
+
+> 설치 없이 바로 사용해보세요. 디자인만 구경하려면 [데모 모드](https://micro-influencer-quality-scout-jueqe7ywdks3vl3recauhz.streamlit.app/?demo=1)로 (API 키 불필요)
 
 ---
 
